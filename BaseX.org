@@ -1,0 +1,7 @@
+* Purpose
+This is an explanation of the save system, or at least the plan for the save system. I am not sure what extent I will implement BaseX, but I am using it out of interest rather than as a working option.
+** Schema
+We have decided to go with some kind of XML document for the card data, the exact implementation is still being considered but I am leaning towards something like this: =BaseX -> List.xml -> <card name "card1">= where the database system uses BaseX, a XML database engine, that uses XQuery. 
+** BaseX
+I have been messing with BaseX as an independent application (BaseX GUI) and while I do find it difficult to use, it seems to be very powerful so I am inclined to try it. Right now, I plan to use it to validate my schemas.
+
