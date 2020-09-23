@@ -1,0 +1,16 @@
+* Overview
+The versioning for the /releases/ will be as follows: =release type= =code review= . =Number=
+
+** Release Type
+There will just be two release types:
+- =r=: Review
+- =f=: Final
+
+** Code Review
+This is misleading since we will be starting from code review 2 and the first release is =r0.1=, but this can be changed going forward at any point.
+
+** Number
+This is just a number that will be for the number of releases for each code review. This is a preventative measure for difficulties in changing the versions listed.
+
+* Note
+I will try marking all releases as pre-release until we have a version that /works/, I don't think it is important but I think is adds some professionalism so to speak; despite that being taken away by stating me stating it.
